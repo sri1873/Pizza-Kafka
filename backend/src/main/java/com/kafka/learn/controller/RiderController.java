@@ -30,7 +30,7 @@ public class RiderController {
 
     @PostMapping("/rider/accept")
     public void acceptOrder(@RequestParam UUID orderId, @RequestParam UUID riderId) {
-        riderService.acceptOrder(orderId);
+        riderService.acceptOrder(orderId, riderId);
     }
 
     @GetMapping("/rider/assigned")

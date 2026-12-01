@@ -5,7 +5,6 @@ import com.kafka.learn.dto.OrderResponseDTO;
 import com.kafka.learn.dto.UpdateOrderStatusDTO;
 import com.kafka.learn.service.RestaurantService;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
@@ -30,9 +29,9 @@ public class RestaurantController {
     }
 
     @GetMapping("/restaurant/order/byrider")
-    public ResponseEntity<OrderResponseDTO> findByRiderId(@RequestParam UUID riderId) {
+    public OrderResponseDTO findByRiderId(@RequestParam UUID riderId) {
 
-        return ResponseEntity.ok(restaurantService.getOrderByRiderId(riderId));
+        return restaurantService.getOrderByRiderId(riderId);
 
     }
 
@@ -45,6 +44,11 @@ public class RestaurantController {
     @GetMapping("/restaurant/order/byuser/past")
     public List<OrderResponseDTO> findPastOrders(@RequestParam UUID userId) {
         return restaurantService.getPastOrderByUserId(userId);
+    }
+
+    @GetMapping("/restaurant/order/byStatus")
+    public List<OrderResponseDTO> findOrdersByStatus(@RequestParam String status) {
+        return restaurantService.getOrdersByStatus(status);
     }
 
 }

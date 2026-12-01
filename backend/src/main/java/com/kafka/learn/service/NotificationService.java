@@ -33,7 +33,7 @@ public class NotificationService {
         return emitter;
     }
 
-    public void sendNotification(UUID userId, Notification notification) {
+    public void sendNotification(UUID userId, Notification<?> notification) {
         lastNotifications.put(userId, notification);
         SseEmitter emitter = emitters.get(userId);
         if (emitter != null) {

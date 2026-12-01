@@ -1,6 +1,5 @@
 package com.kafka.learn.dto;
 
-import com.kafka.learn.entities.OrderDetails;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
@@ -12,9 +11,8 @@ import java.util.UUID;
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-public class Notification {
+public class Notification<T> {
     private UUID orderId;
-    private String role;
     private String message;
-    private OrderDetails orderDetails;
+    private T data;
 }
