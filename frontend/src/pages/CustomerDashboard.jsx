@@ -31,7 +31,7 @@ export default function CustomerDashboard() {
 
     useEffect(() => {
         if (!notification) return;
-        setOrder(notification?.orderDetails);
+        setOrder(notification);
     }, [notification]);
 
     // poll rider location once a rider is assigned

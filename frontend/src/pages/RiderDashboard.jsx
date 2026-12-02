@@ -24,14 +24,18 @@ const RiderDashboard = () => {
   useEffect(() => {
     axios.get(`http://localhost:8080/restaurant/order/byrider?riderId=${userId}`)
       .then((response) => {
-        if (response.data !== null) {
+        console.log("Rider assigned order:", response);
+        if (response.data && response.data.length!=0) {
+          console.log("Rider has an assigned order:", response.data);
           riderAssignedRef.current = true;
           setRiderActive(true);
           sessionStorage.setItem("isOnline", !riderActive);
           globalThis.dispatchEvent(new Event('riderStatusChanged'));
           setAssignedOrder(response.data);
         }
-      });
+      }).catch((error) => {
+        console.error("Error fetching rider assigned order:", error);
+      })
   }, [userId]);
   const DESTINATION = { longitude: -6.1968278, latitude: 53.3528938 };
   const KAFKA_LOCATION = { longitude: -6.260558, latitude: 53.3473806 };

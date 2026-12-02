@@ -1,7 +1,5 @@
-
 const Cart = ({ cart, setCart }) => {
-
-
+    
     const increment = (item) => {
         const updated = cart.map(c =>
             `${c.name}-${c.size}` === `${item.name}-${item.size}`

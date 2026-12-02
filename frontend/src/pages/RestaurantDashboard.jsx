@@ -22,12 +22,13 @@ export default function RestaurantDashboard() {
   useEffect(() => {
     if (notification === null) return;
     if (activeTab === "PLACED") {
-      setOrders(prev => [notification?.orderDetails, ...prev]);
+      console.log(notification);
+      setOrders(prev => [notification , ...prev]);
     }
   }, [notification]);
 
   useEffect(() => {
-    axios.get("http://localhost:8080/restaurant/orders?status=" + TABS[activeTab])
+    axios.get("http://localhost:8080/restaurant/order/byStatus?status=" + TABS[activeTab])
       .then(response => setOrders(response.data))
       .catch(error => console.error("Error fetching orders:", error));
   }, [activeTab]);
@@ -37,7 +38,7 @@ export default function RestaurantDashboard() {
     const nextStatus = STATUS_FLOW[order.status];
 
     axios.put("http://localhost:8080/restaurant/update/orderstatus",
-      { orderId, userId: order.user.userId, status: nextStatus })
+      { orderId, userId: order.userId, status: nextStatus })
       .then(() => {
         setOrders(prev => prev.filter(o => o.orderId !== orderId));
       })
@@ -86,13 +87,13 @@ export default function RestaurantDashboard() {
                 <td className="py-3 font-medium text-gray-900 text-center">
                   <span className="text-xs text-gray-500">#{order.orderId.slice(0, 8)}</span>
                 </td>
-                <td className="py-3 text-gray-600 text-center">
+                {/* <td className="py-3 text-gray-600 text-center">
                   {order.items.map((item, i) => (
                     <div key={item.item} className={i > 0 ? "text-xs text-gray-400" : ""}>
                       {item.item} x{item.quantity}
                     </div>
                   ))}
-                </td>
+                </td> */}
                 <td className="py-3 text-gray-400 text-center whitespace-nowrap">
                   {new Date(order.lastUpdated).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}
                 </td>

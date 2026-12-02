@@ -19,7 +19,7 @@ export default function Login() {
     const login = (role, path,label) => {
         localStorage.setItem("role", role);
         if (role === "customer") {
-            localStorage.setItem("userId", "123e4567-e89b-12d3-a456-426614174000");
+            localStorage.setItem("userId", "37d1d78c-5020-460f-aeb4-a9324ab1f4b8");
         } else if (role === "restaurant") {
             localStorage.setItem("userId", "f3e1c2d4-5b6a-7c8d-9e0f-1a2b3c4d5e6f");
         }

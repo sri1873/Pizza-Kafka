@@ -7,11 +7,12 @@ const Checkout = ({ cart }) => {
     const placeOrder = (cart) => {
         const orderDetails = {
             userId: localStorage.getItem("userId"),
-            de̥sitinati̥on: "",
+            destination: "",
             deliveryAddress: "",
-            items: cart.map(item => ({
-                item: item.name,
-                quantity: item.quantity
+            orderItems: cart.map(item => ({
+                itemId: item.itemId,
+                quantity: item.quantity,
+                price: item.price
             }))
         };
         axios.post('http://localhost:8080/restaurant/placeorder', orderDetails).then(response => {

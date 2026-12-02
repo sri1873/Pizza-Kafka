@@ -1,7 +1,8 @@
 
 const pizzaData = [
     {
-        imageUrl: "https://cdn.prd02apaie.solutions4delivery.com/images/Products/Original/Apache_Pepperoni-11535.webp",
+        itemId: "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+        imageUrl: "https://images.dominos.co.in/nextgen-catalog/media/prod/Dominos/HomeProductV1/0bc1cfea-2868-4ebb-946c-de176708008d_PaneerSpiceSupremeFullSizeCards1080X1050.webp",
         name: "Kafka's Pepperoni",
         size: "Large (14 inch) Regular",
         allergens: ["Wheat", "Dairy"],
@@ -9,7 +10,8 @@ const pizzaData = [
         price: 14.99
     },
     {
-        imageUrl: "https://cdn.prd02apaie.solutions4delivery.com/images/Products/Original/_BBQ_Apache_Chicken___Bacon-11533.webp",
+        itemId: "",
+        imageUrl: "https://images.dominos.co.in/nextgen-catalog/media/prod/Dominos/HomeProductV1/0bc1cfea-2868-4ebb-946c-de176708008d_PaneerSpiceSupremeFullSizeCards1080X1050.webp",
         name: "BBQ Kafka Chicken & Bacon",
         size: "Large (14 inch) Regular",
         allergens: ["Wheat", "Dairy", "Soy"],
@@ -18,7 +20,8 @@ const pizzaData = [
     },
 
     {
-        imageUrl: "https://cdn.prd02apaie.solutions4delivery.com/images/Products/Original/_Spice_Bag_Apache-11528.webp",
+        itemId: "",
+        imageUrl: "https://images.dominos.co.in/nextgen-catalog/media/prod/Dominos/HomeProductV1/0bc1cfea-2868-4ebb-946c-de176708008d_PaneerSpiceSupremeFullSizeCards1080X1050.webp",
         name: "Spice Bag Kafka",
         size: "Large (14 inch) Regular",
         allergens: ["Wheat", "Celery", "Dairy"],
@@ -26,7 +29,8 @@ const pizzaData = [
         price: 14.99
     },
     {
-        imageUrl: "https://cdn.prd02apaie.solutions4delivery.com/images/Products/Original/_The_Don_Kebab_Pizza-11263.webp",
+        itemId: "",
+        imageUrl: "https://images.dominos.co.in/nextgen-catalog/media/prod/Dominos/HomeProductV1/0bc1cfea-2868-4ebb-946c-de176708008d_PaneerSpiceSupremeFullSizeCards1080X1050.webp",
         name: "The Don Kebab Pizza",
         size: "Large (14 inch) Regular",
         allergens: ["Wheat", "Dairy", "Soy"],
@@ -34,7 +38,8 @@ const pizzaData = [
         price: 14.99
     },
     {
-        imageUrl: "https://cdn.prd02apaie.solutions4delivery.com/images/Products/Original/Plain_Cheese_Pizza-11536.webp",
+        itemId: "",
+        imageUrl: "https://images.dominos.co.in/nextgen-catalog/media/prod/Dominos/HomeProductV1/0bc1cfea-2868-4ebb-946c-de176708008d_PaneerSpiceSupremeFullSizeCards1080X1050.webp",
         name: "Plain Cheese Pizza",
         size: "Large (14 inch) Regular",
         allergens: ["Wheat", "Dairy"],
@@ -42,7 +47,8 @@ const pizzaData = [
         price: 14.99
     },
     {
-        imageUrl: "https://cdn.prd02apaie.solutions4delivery.com/images/Products/Original/The_Big_Chief-11537.webp",
+        itemId: "",
+        imageUrl: "https://images.dominos.co.in/nextgen-catalog/media/prod/Dominos/HomeProductV1/0bc1cfea-2868-4ebb-946c-de176708008d_PaneerSpiceSupremeFullSizeCards1080X1050.webp",
         name: "The Big Chief",
         size: "Large (14 inch) Regular",
         allergens: ["Wheat", "Dairy"],
@@ -50,7 +56,8 @@ const pizzaData = [
         price: 14.99
     },
     {
-        imageUrl: "https://cdn.prd02apaie.solutions4delivery.com/images/Products/Original/_Hot_Honey_Pepperoni-11532.webp",
+        itemId: "",
+        imageUrl: "https://images.dominos.co.in/nextgen-catalog/media/prod/Dominos/HomeProductV1/0bc1cfea-2868-4ebb-946c-de176708008d_PaneerSpiceSupremeFullSizeCards1080X1050.webp",
         name: "Hot Honey Pepperoni",
         size: "Large (14 inch) Regular",
         allergens: ["Wheat", "Dairy"],
@@ -58,7 +65,8 @@ const pizzaData = [
         price: 14.99
     },
     {
-        imageUrl: "https://cdn.prd02apaie.solutions4delivery.com/images/Products/Original/_Buffalo-11538.webp",
+        itemId: "",
+        imageUrl: "https://images.dominos.co.in/nextgen-catalog/media/prod/Dominos/HomeProductV1/0bc1cfea-2868-4ebb-946c-de176708008d_PaneerSpiceSupremeFullSizeCards1080X1050.webp",
         name: "Buffalo Pizza",
         size: "Large (14 inch) Regular",
         allergens: ["Wheat", "Dairy"],
@@ -66,7 +74,8 @@ const pizzaData = [
         price: 14.99
     },
     {
-        imageUrl: "https://cdn.prd02apaie.solutions4delivery.com/images/Products/Original/Hot_Apache-11539.webp",
+        itemId: "",
+        imageUrl: "https://images.dominos.co.in/nextgen-catalog/media/prod/Dominos/HomeProductV1/0bc1cfea-2868-4ebb-946c-de176708008d_PaneerSpiceSupremeFullSizeCards1080X1050.webp",
         name: "Hot Kafka",
         size: "Large (14 inch) Regular",
         allergens: ["Wheat", "Dairy"],
@@ -74,7 +83,8 @@ const pizzaData = [
         price: 14.99
     },
     {
-        imageUrl: "https://cdn.prd02apaie.solutions4delivery.com/images/Products/Original/Hawaiian-11541.webp",
+        itemId: "",
+        imageUrl: "https://images.dominos.co.in/nextgen-catalog/media/prod/Dominos/HomeProductV1/0bc1cfea-2868-4ebb-946c-de176708008d_PaneerSpiceSupremeFullSizeCards1080X1050.webp",
         name: "Hawaiian",
         size: "Large (14 inch) Regular",
         allergens: ["Wheat", "Dairy"],
@@ -85,7 +95,7 @@ const pizzaData = [
 export default function Card({ handleAddToCart }) {
     return <div className="cards pizza-list grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 ">
         {pizzaData.map((pizza) => <div key={pizza.name} className="pizza-item shadow-xl cursor-pointer rounded-2xl bg-[#faedcd] drop-shadow-black p-4 mb-4 w-fit text-left">
-            <img src={pizza.imageUrl} alt={pizza.name} className=" h-64  mb-4" />
+            <img src={pizza.imageUrl} alt={pizza.name} className="mb-4" />
             <h2 className="text-xl font-bold mb-2">{pizza.name}</h2>
             <p className="text-gray-600 mb-2">{pizza.size}</p>
             <div className="allergens flex gap-2 mb-2">
